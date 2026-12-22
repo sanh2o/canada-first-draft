@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First draft: how much do Canada's first economic figures change?</title>
+<meta name="description" content="Every first figure for Canada's payroll jobs and monthly GDP since 2015, compared with what the same month looked like a year later.">
+<link rel="stylesheet" href="css/site.css"><script defer src="js/model.js"></script><script defer src="js/page.js"></script></head>
+<body><header class="top"><div><b>First draft</b><a href="#month">Find a month</a><a href="#gdp">GDP</a><a href="#sectors">By industry</a><a href="#method">Method</a></div></header>
+<main>
+<h1 id="claim">Loading…</h1><p class="lede" id="lede"></p>
+<section class="card pair" aria-label="Average monthly change in payroll jobs"><h3 id="pairTitle"></h3><div id="pair"></div></section>
+<p id="soWhat"></p><p class="warn" id="fair"></p>
+<h2 id="month">Find a month</h2><p>Each bar is one month. It shows how far the figure moved between its first release and a year later. Pick a bar to read that month's history.</p>
+<p class="row"><label for="set">Figure</label><select id="set"><option value="jobs">Payroll jobs, monthly change</option><option value="gdp">GDP, monthly growth</option></select></p>
+<div class="card"><div class="bars" id="bars"></div><ul class="key short"><li style="--c:var(--acc)">Moved up</li><li style="--c:var(--neg)">Moved down</li><li style="--c:var(--base)">March to December 2020, left out of the averages</li></ul></div>
+<div class="card" style="margin-top:1rem"><label for="m">Month</label><select id="m"></select><div id="story" aria-live="polite"></div></div>
+<h2 id="gdp">GDP does not lean</h2><p id="gdpText"></p>
+<h2>Year by year</h2><div class="card wrap"><table id="yr"><thead><tr><th>Year</th><th class="r">Months</th><th class="r">Jobs: first figure</th><th class="r">Jobs: a year later</th><th class="r">Months that moved up</th><th class="r">GDP: first figure</th><th class="r">GDP: a year later</th></tr></thead><tbody></tbody></table></div><p class="small">Averages per month, with every month of 2020 included in its row. 2015 has 11 months for jobs. The last year ends with the newest month that is a year old.</p>
+<h2 id="sectors">By industry</h2><p id="secText"></p><div class="card wrap"><table id="sc"><thead><tr><th>Industry</th><th class="r">Average move in jobs</th><th class="r">95% range</th><th class="r">Months up</th><th class="r">Typical size of move</th></tr></thead><tbody></tbody></table></div>
+<h2 id="method">Method and limits</h2><div id="methodText"></div>
+<footer><p>Source: Statistics Canada, tables <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410033101">14-10-0331</a> and <a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610049101">36-10-0491</a>, reproduced and distributed on an "as is" basis with the permission of Statistics Canada. This does not constitute an endorsement by Statistics Canada of this product. Code MIT, text and derived figures CC BY 4.0.</p></footer>
+</main></body></html>

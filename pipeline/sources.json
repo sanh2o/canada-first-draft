@@ -1,0 +1,50 @@
+{
+ "_doc": "Sources for 23_stat_vintage (how much StatCan's first figures change). StatCan's own release-history ('real-time') tables, full-table CSV zips.",
+ "sources": [
+  {
+   "id": "statcan_rt_36100042",
+   "kind": "file",
+   "theme": "vintage",
+   "licence": "Statistics Canada Open Licence",
+   "title": "Real-time GDP table 36-10-0042",
+   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100042-eng.zip",
+   "dest": "statcan_realtime/36100042-eng.zip"
+  },
+  {
+   "id": "statcan_rt_18100259",
+   "kind": "file",
+   "theme": "vintage",
+   "licence": "Statistics Canada Open Licence",
+   "title": "Real-time price table 18-10-0259",
+   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/18100259-eng.zip",
+   "dest": "statcan_realtime/18100259-eng.zip"
+  },
+  {
+   "id": "statcan_rt_36100491",
+   "kind": "file",
+   "theme": "vintage",
+   "licence": "Statistics Canada Open Licence",
+   "title": "Real-time table of GDP at basic prices by industry, monthly (36-10-0491)",
+   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100491-eng.zip",
+   "dest": "statcan_realtime/36100491-eng.zip"
+  },
+  {
+   "id": "statcan_rt_14100331",
+   "kind": "file",
+   "theme": "vintage",
+   "licence": "Statistics Canada Open Licence",
+   "title": "Real-time payroll employment table 14-10-0331",
+   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100331-eng.zip",
+   "dest": "statcan_realtime/14100331-eng.zip"
+  },
+  {
+   "id": "statcan_rt_14100332",
+   "kind": "file",
+   "theme": "vintage",
+   "licence": "Statistics Canada Open Licence",
+   "title": "Real-time payroll employment table 14-10-0332",
+   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100332-eng.zip",
+   "dest": "statcan_realtime/14100332-eng.zip"
+  }
+ ]
+}
